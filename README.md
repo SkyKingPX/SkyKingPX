@@ -3,7 +3,7 @@
 I'm Sky and live in Germany.
 
 - 🔭 I’m currently working on Minecraft Plugins/Mods, Unreal Engine Games, [MCSManager](https://mcsmanager.com/) and other things
-- 🌱 Currently learning Java & TypeScript and making Games with Unreal Engine 5
+- 🌱 Currently learning Rust and Go
 - 📫 How to reach me: Discord Username: SkyKing_PX
 - 😄 Pronouns: He/Him
 - 💡 Lead Developer at [Soncresity Industries](https://github.com/Soncresity-Industries)
