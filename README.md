@@ -7,6 +7,7 @@ I'm Sky and live in Germany.
 - 📫 How to reach me: Discord Username: SkyKing_PX
 - 😄 Pronouns: He/Him
 - 💡 Lead Developer at [Soncresity Industries](https://github.com/Soncresity-Industries)
+- 🔥 CEO and Founder of Phoenix Productions
 
 ###
 
